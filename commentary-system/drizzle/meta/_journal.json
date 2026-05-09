@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1778282388202,
+      "tag": "0000_skinny_the_watchers",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1778292048063,
+      "tag": "0001_clear_revanche",
+      "breakpoints": true
+    }
+  ]
+}

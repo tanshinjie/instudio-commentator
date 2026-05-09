@@ -1,0 +1,123 @@
+{
+  "version": "1.0",
+  "format": "studio-recap",
+  "generated_at": "2026-05-09T00:00:00Z",
+  "match_info": {
+    "player_1": "Player 1",
+    "player_2": "Player 2",
+    "total_duration_seconds": 63,
+    "game": "Tetris Battle"
+  },
+  "segment_duration": 8,
+  "aspect_ratio": "16:9",
+  "resolution": "720p",
+  "fps": 24,
+  "character_anchors": {
+    "marcus": "An anthropomorphic fox character with orange-brown fur, pointed ears, and expressive amber eyes. He wears a tailored navy blue suit with a matching tie and white dress shirt. His posture is energetic and forward-leaning. He sits on the left side of the desk.",
+    "zara": "An anthropomorphic brown bear character with warm dark fur and a friendly face. He wears a charcoal grey suit with an open white collar shirt and a burgundy pocket square. His build is broad and sturdy. He sits on the right side of the desk."
+  },
+  "environment_anchor": "A high-end esports commentary studio with a curved wooden desk. Behind the desk, a large window reveals a cyberpunk cityscape at night with neon purple and cyan lights on buildings. The studio has subtle cyan LED strips along the desk edge and recessed ceiling lights. Broadcast monitors flank both sides. The atmosphere is professional yet futuristic.",
+  "acts": [
+    {
+      "act": "INTRO",
+      "description": "Hosts tease the upcoming match without spoiling the outcome",
+      "segments": [
+        {
+          "segment_index": 0,
+          "duration": 8,
+          "prompt": "Create a single continuous 8-second cinematic shot.\n\nCamera: Camera locked at eye level. Wide establishing shot on a 24mm lens. Static, no movement.\n\nSubject: An anthropomorphic fox character with orange-brown fur, pointed ears, and expressive amber eyes. He wears a tailored navy blue suit with a matching tie and white dress shirt. His posture is energetic and forward-leaning. He sits on the left side of the desk. An anthropomorphic brown bear character with warm dark fur and a friendly face. He wears a charcoal grey suit with an open white collar shirt and a burgundy pocket square. His build is broad and sturdy. He sits on the right side of the desk.\n\nAction: The fox turns to camera with a welcoming smile. The bear nods along, hands clasped on the desk. Professional and inviting energy.\n\nEnvironment: A high-end esports commentary studio with a curved wooden desk. Behind the desk, a large window reveals a cyberpunk cityscape at night with neon purple and cyan lights on buildings. The studio has subtle cyan LED strips along the desk edge and recessed ceiling lights. Broadcast monitors flank both sides. The atmosphere is professional yet futuristic.\n\nLighting: Three-point studio lighting: key light from above-right casting soft shadows, fill light from left at 60% intensity, cyan-tinted rim light from behind creating edge separation. Neon ambient glow from the cityscape window provides purple-pink environmental fill.\n\nStyle: 3D Pixar-quality animation. Detailed fur textures with individual strands visible. Fine fabric weave on suits. Subtle subsurface scattering on skin/fur. Soft depth of field. No motion blur. Clean, sharp rendering. Cinematic color grading with purple-cyan tones.\n\nAudio: The fox says: 'Welcome back everyone! We have an incredible Tetris Battle to show you today.' The bear says: 'Player 1 versus Player 2. Trust me, you do not want to blink.' Soft ambient studio hum.\n\nNegative: no humans, no realistic faces, no live action, no text overlays, no watermarks, no glitch artifacts, no aspect ratio change.",
+          "metadata": {
+            "drama_phase": "INTRO",
+            "intensity": 0.3,
+            "speakers_in_segment": ["Caster", "Analyst"],
+            "commentary_lines": [
+              { "speaker": "Caster", "text": "Welcome back everyone! We have an incredible Tetris Battle to show you today." },
+              { "speaker": "Analyst", "text": "Player 1 versus Player 2. Trust me, you do not want to blink." }
+            ]
+          }
+        },
+        {
+          "segment_index": 1,
+          "duration": 8,
+          "prompt": "Create a single continuous 8-second cinematic shot.\n\nCamera: Camera at eye level. Medium two-shot on a 35mm lens. Slight push-in toward both characters.\n\nSubject: An anthropomorphic fox character with orange-brown fur, pointed ears, and expressive amber eyes. He wears a tailored navy blue suit with a matching tie and white dress shirt. His posture is energetic and forward-leaning. He sits on the left side of the desk. An anthropomorphic brown bear character with warm dark fur and a friendly face. He wears a charcoal grey suit with an open white collar shirt and a burgundy pocket square. His build is broad and sturdy. He sits on the right side of the desk.\n\nAction: The fox gestures excitedly toward an off-screen monitor. The bear leans forward with anticipation, raising one eyebrow. Building hype energy.\n\nEnvironment: A high-end esports commentary studio with a curved wooden desk. Behind the desk, a large window reveals a cyberpunk cityscape at night with neon purple and cyan lights on buildings. The studio has subtle cyan LED strips along the desk edge and recessed ceiling lights. Broadcast monitors flank both sides. The atmosphere is professional yet futuristic.\n\nLighting: Three-point studio lighting: key light from above-right casting soft shadows, fill light from left at 60% intensity, cyan-tinted rim light from behind creating edge separation. Neon ambient glow from the cityscape window provides purple-pink environmental fill.\n\nStyle: 3D Pixar-quality animation. Detailed fur textures with individual strands visible. Fine fabric weave on suits. Subtle subsurface scattering on skin/fur. Soft depth of field. No motion blur. Clean, sharp rendering. Cinematic color grading with purple-cyan tones.\n\nAudio: The fox says: 'Five KOs in sixty-three seconds. Let that sink in.' The bear says: 'Let's roll the tape. Watch closely.' Soft ambient studio hum building slightly in energy.\n\nNegative: no humans, no realistic faces, no live action, no text overlays, no watermarks, no glitch artifacts, no aspect ratio change.",
+          "metadata": {
+            "drama_phase": "INTRO",
+            "intensity": 0.5,
+            "speakers_in_segment": ["Caster", "Analyst"],
+            "commentary_lines": [
+              { "speaker": "Caster", "text": "Five KOs in sixty-three seconds. Let that sink in." },
+              { "speaker": "Analyst", "text": "Let's roll the tape. Watch closely." }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "act": "REPLAY",
+      "description": "Raw game replay footage — no AI generation needed",
+      "source_file": "game_replay.mp4",
+      "start_time": 0,
+      "end_time": 63
+    },
+    {
+      "act": "DEBRIEF",
+      "description": "Hosts discuss what we just watched — reactions, analysis, highlights",
+      "segments": [
+        {
+          "segment_index": 2,
+          "duration": 8,
+          "prompt": "Create a single continuous 8-second cinematic shot.\n\nCamera: Camera at eye level. Wide shot on a 24mm lens. Both characters visible. Quick snap from black to the studio scene.\n\nSubject: An anthropomorphic fox character with orange-brown fur, pointed ears, and expressive amber eyes. He wears a tailored navy blue suit with a matching tie and white dress shirt. His posture is energetic and forward-leaning. He sits on the left side of the desk. An anthropomorphic brown bear character with warm dark fur and a friendly face. He wears a charcoal grey suit with an open white collar shirt and a burgundy pocket square. His build is broad and sturdy. He sits on the right side of the desk.\n\nAction: Both characters lean back with wide eyes, exhaling in amazement. The fox shakes his head in disbelief. The bear claps once, impressed.\n\nEnvironment: A high-end esports commentary studio with a curved wooden desk. Behind the desk, a large window reveals a cyberpunk cityscape at night with neon purple and cyan lights on buildings. The studio has subtle cyan LED strips along the desk edge and recessed ceiling lights. Broadcast monitors flank both sides. The atmosphere is professional yet futuristic.\n\nLighting: Three-point studio lighting: key light from above-right casting soft shadows, fill light from left at 60% intensity, cyan-tinted rim light from behind creating edge separation. Neon ambient glow from the cityscape window provides purple-pink environmental fill.\n\nStyle: 3D Pixar-quality animation. Detailed fur textures with individual strands visible. Fine fabric weave on suits. Subtle subsurface scattering on skin/fur. Soft depth of field. No motion blur. Clean, sharp rendering. Cinematic color grading with purple-cyan tones.\n\nAudio: The fox says: 'Wow. Just wow. That was absolutely insane.' The bear says: 'I am speechless. The speed, the precision.' Soft ambient studio hum.\n\nNegative: no humans, no realistic faces, no live action, no text overlays, no watermarks, no glitch artifacts, no aspect ratio change.",
+          "metadata": {
+            "drama_phase": "DEBRIEF",
+            "intensity": 0.8,
+            "speakers_in_segment": ["Caster", "Analyst"],
+            "commentary_lines": [
+              { "speaker": "Caster", "text": "Wow. Just wow. That was absolutely insane." },
+              { "speaker": "Analyst", "text": "I am speechless. The speed, the precision." }
+            ]
+          }
+        },
+        {
+          "segment_index": 3,
+          "duration": 8,
+          "prompt": "Create a single continuous 8-second cinematic shot.\n\nCamera: Camera at eye level. Medium close-up on a 50mm lens centered on the bear character. Static hold.\n\nSubject: An anthropomorphic brown bear character with warm dark fur and a friendly face. He wears a charcoal grey suit with an open white collar shirt and a burgundy pocket square. His build is broad and sturdy. He sits on the right side of the desk.\n\nAction: The bear gestures analytically with one paw, making points. His expression is warm and impressed. He occasionally glances to his left as if recalling the game.\n\nEnvironment: A high-end esports commentary studio with a curved wooden desk. Behind the desk, a large window reveals a cyberpunk cityscape at night with neon purple and cyan lights on buildings. The studio has subtle cyan LED strips along the desk edge and recessed ceiling lights. Broadcast monitors flank both sides. The atmosphere is professional yet futuristic.\n\nLighting: Three-point studio lighting: key light from above-right casting soft shadows, fill light from left at 60% intensity, cyan-tinted rim light from behind creating edge separation. Neon ambient glow from the cityscape window provides purple-pink environmental fill.\n\nStyle: 3D Pixar-quality animation. Detailed fur textures with individual strands visible. Fine fabric weave on suits. Subtle subsurface scattering on skin/fur. Soft depth of field. No motion blur. Clean, sharp rendering. Cinematic color grading with purple-cyan tones.\n\nAudio: The bear says: 'That first KO at fifteen seconds set the tone completely. Player 1 never looked back after that.' Soft ambient studio hum.\n\nNegative: no humans, no realistic faces, no live action, no text overlays, no watermarks, no glitch artifacts, no aspect ratio change.",
+          "metadata": {
+            "drama_phase": "DEBRIEF",
+            "intensity": 0.5,
+            "speakers_in_segment": ["Analyst"],
+            "commentary_lines": [
+              { "speaker": "Analyst", "text": "That first KO at fifteen seconds set the tone completely. Player 1 never looked back after that." }
+            ]
+          }
+        },
+        {
+          "segment_index": 4,
+          "duration": 8,
+          "prompt": "Create a single continuous 8-second cinematic shot.\n\nCamera: Camera at eye level. Medium close-up on a 50mm lens centered on the fox character. Static hold.\n\nSubject: An anthropomorphic fox character with orange-brown fur, pointed ears, and expressive amber eyes. He wears a tailored navy blue suit with a matching tie and white dress shirt. His posture is energetic and forward-leaning. He sits on the left side of the desk.\n\nAction: The fox speaks with enthusiasm, one hand making a chopping gesture to emphasize a point. His amber eyes are bright with excitement.\n\nEnvironment: A high-end esports commentary studio with a curved wooden desk. Behind the desk, a large window reveals a cyberpunk cityscape at night with neon purple and cyan lights on buildings. The studio has subtle cyan LED strips along the desk edge and recessed ceiling lights. Broadcast monitors flank both sides. The atmosphere is professional yet futuristic.\n\nLighting: Three-point studio lighting: key light from above-right casting soft shadows, fill light from left at 60% intensity, cyan-tinted rim light from behind creating edge separation. Neon ambient glow from the cityscape window provides purple-pink environmental fill.\n\nStyle: 3D Pixar-quality animation. Detailed fur textures with individual strands visible. Fine fabric weave on suits. Subtle subsurface scattering on skin/fur. Soft depth of field. No motion blur. Clean, sharp rendering. Cinematic color grading with purple-cyan tones.\n\nAudio: The fox says: 'Five KOs in one minute. That is elite level Tetris. Cannot wait for the rematch.' Soft ambient studio hum.\n\nNegative: no humans, no realistic faces, no live action, no text overlays, no watermarks, no glitch artifacts, no aspect ratio change.",
+          "metadata": {
+            "drama_phase": "DEBRIEF",
+            "intensity": 0.5,
+            "speakers_in_segment": ["Caster"],
+            "commentary_lines": [
+              { "speaker": "Caster", "text": "Five KOs in one minute. That is elite level Tetris. Cannot wait for the rematch." }
+            ]
+          }
+        },
+        {
+          "segment_index": 5,
+          "duration": 8,
+          "prompt": "Create a single continuous 8-second cinematic shot.\n\nCamera: Camera at eye level. Medium two-shot on a 35mm lens. Gentle lateral track. Both characters in frame for closing remarks.\n\nSubject: An anthropomorphic fox character with orange-brown fur, pointed ears, and expressive amber eyes. He wears a tailored navy blue suit with a matching tie and white dress shirt. His posture is energetic and forward-leaning. He sits on the left side of the desk. An anthropomorphic brown bear character with warm dark fur and a friendly face. He wears a charcoal grey suit with an open white collar shirt and a burgundy pocket square. His build is broad and sturdy. He sits on the right side of the desk.\n\nAction: Both characters face each other briefly then turn to camera. The fox waves. The bear gives a thumbs up. Friendly sign-off energy.\n\nEnvironment: A high-end esports commentary studio with a curved wooden desk. Behind the desk, a large window reveals a cyberpunk cityscape at night with neon purple and cyan lights on buildings. The studio has subtle cyan LED strips along the desk edge and recessed ceiling lights. Broadcast monitors flank both sides. The atmosphere is professional yet futuristic.\n\nLighting: Three-point studio lighting: key light from above-right casting soft shadows, fill light from left at 60% intensity, cyan-tinted rim light from behind creating edge separation. Neon ambient glow from the cityscape window provides purple-pink environmental fill. Warm color temperature shift. Relaxed ambient glow.\n\nStyle: 3D Pixar-quality animation. Detailed fur textures with individual strands visible. Fine fabric weave on suits. Subtle subsurface scattering on skin/fur. Soft depth of field. No motion blur. Clean, sharp rendering. Cinematic color grading with purple-cyan tones.\n\nAudio: The fox says: 'Thanks for watching everyone. See you next time.' The bear says: 'Until then, keep stacking!' Soft ambient studio hum. Faint applause.\n\nNegative: no humans, no realistic faces, no live action, no text overlays, no watermarks, no glitch artifacts, no aspect ratio change.",
+          "metadata": {
+            "drama_phase": "CLOSING",
+            "intensity": 0.2,
+            "speakers_in_segment": ["Caster", "Analyst"],
+            "commentary_lines": [
+              { "speaker": "Caster", "text": "Thanks for watching everyone. See you next time." },
+              { "speaker": "Analyst", "text": "Until then, keep stacking!" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+# Project TODO
+
+- [x] Basic homepage layout with pipeline UI
+- [x] Commentary engine (stages 1-4) client-side
+- [x] Intensity timeline visualization
+- [x] Phase distribution display
+- [x] Collapsible stage cards
+- [x] Upgrade to full-stack (web-db-user)
+- [x] Add GEMINI_API_KEY secret
+- [x] Backend route: Gemini LLM commentary generation (Stage 3)
+- [x] Backend route: Gemini TTS audio synthesis (Stage 5)
+- [x] Frontend: call backend for LLM commentary instead of templates
+- [x] Frontend: TTS playback UI with audio player per segment
+- [x] Restore Home.tsx after upgrade merge conflict
+- [x] Fix: Audio playback not working when clicking TTS button (PCM→WAV conversion)
+- [x] Fix: Repeated/similar commentary lines (batch LLM with context of previous lines)
+- [x] Fix: Commentary spacing doesn't consider speech duration (duration-aware filtering + wider intervals)
+- [x] Add debug panel showing raw LLM input prompts and output results for commentary generation
+- [x] Add debug panel showing raw TTS input prompts and output results
+- [x] Update GameStateFrame type to new granular schema (per-player objects with lines_sent, board_height, attack_type, combo_count, back_to_back, pieces_placed, apm)
+- [x] Update event taxonomy to 11 types (spike, perfect_clear, all_clear, back_to_back, downstack, etc.)
+- [x] Update computeDerivedSignals to work with nested player objects
+- [x] Update detectDramaPhases to leverage richer signals (combos, b2b, perfect clears, APM)
+- [x] Update LLM prompt in server/commentary.ts to pass expanded context
+- [x] Update frontend frame validation and Stage 1 table display
+- [x] Update tests for new schema
+- [x] Add batch TTS generation endpoint that generates all audio segments sequentially
+- [x] Package all WAV files + metadata JSON into a downloadable ZIP
+- [x] Metadata JSON includes: timestamp, speaker, voice, raw_text, drama_phase, intensity, duration_seconds, filename
+- [x] Add "Download All" button in the frontend UI
+- [x] Add post-game commentary: short Caster wrap-up segment + short Analyst reflection segment after final frame
+- [x] Add host awareness: LLM prompt includes previous speaker's line as context, natural conversational transitions (references, setups, agreements)
+- [x] Fix: Both commentators should be excited and speak fast (not just one)
+- [x] Fix: Default voices should be one male and one female (Fenrir/male, Kore/female)
+- [x] Fix: Post-game commentary not appearing in output (checks any frame for ko/top_out)
+- [x] Fix: Download All Audio produces empty ZIP file - moved to client-side ZIP generation with JSZip (avoids S3 upload issues and timeouts)
+- [x] Add ElevenLabs TTS backend route as alternative provider
+- [x] Add Settings panel UI for TTS provider selection (Gemini / ElevenLabs)
+- [x] Add ElevenLabs API key input in Settings (key status shown, managed via Secrets)
+- [x] Add voice selection per speaker for ElevenLabs
+- [x] Implement automatic fallback from Gemini to ElevenLabs when quota exhausted (429 error)
+- [x] Add "Download Transcript" option that exports commentary text + metadata JSON without TTS
+- [x] Re-validate ElevenLabs API key (valid but free plan - needs paid plan for library voices via API)
+- [x] Add explicit "Skip TTS" toggle control in the pipeline UI to skip audio generation entirely
+- [x] Fix: "cannot read phase" error in toast when running pipeline
+- [x] Adjust speaker assignment to achieve 50/50 split between Caster and Analyst
+- [x] Add Stage 5: Video Generation output — produce Veo 3.1-compatible JSON with 8-second segments using 7-layer directorial prompts (fox=Marcus/Caster, bear=Zara/Analyst at esports desk)
+- [x] Add "Download Video Script" button to export the Veo 3.1 segment file
+- [x] Ensure every video segment has dialogue in Audio layer (no empty/ambient-only gaps) — generate contextual filler lines for segments without commentary
+- [x] Add post-match analysis video segments — hosts recap and highlight key moments after the game replay ends
+- [x] Shorten in-game video segment dialogue (quick reactions, 5-10 words) since match is only ~1 min
+- [x] Lengthen post-game video segment dialogue (multi-sentence detailed analysis)
+- [x] Add KO anchor points: explicitly mark KO events in transcript output and Veo video script (metadata, camera, action layers)
+- [x] Add "Studio Recap" mode toggle in UI (alternative to existing "Live Commentary" mode)
+- [x] Studio Recap: Three-act structure (ACT 1 Intro 2-3 segs, ACT 2 Replay placeholder, ACT 3 Debrief 3-5 segs)
+- [x] Studio Recap: Hard cap 30 words per speaker per segment, 15-25 for intro, 20-30 for debrief
+- [x] Studio Recap: ACT 1 must NOT spoil the outcome
+- [x] Studio Recap: ACT 3 must reference specific timestamps/events from game data
+- [x] Studio Recap: Act-based JSON output format (format: "studio-recap", acts array)
